@@ -112,9 +112,12 @@ oder `data/sp_press_seed.json` im Repository. Die Seite zeigt im Fuss an,
 wenn sie mit dem Zwischenspeicher gerechnet wurde.
 
 Ist der Zwischenspeicher aelter als 7 Tage, stoppt die Plausibilitaetspruefung
-den Deploy. Dann auf dem eigenen Rechner auffrischen:
+den Deploy. Dann auf dem eigenen Rechner auffrischen. Die Befehle muessen im
+Projektordner laufen, nicht im uebergeordneten `Trends`-Ordner, sonst findet
+Python das Paket nicht:
 
 ```bash
+cd ~/Trends/index_radar
 python3 -m index_radar --save-press-seed
 git add data/sp_press_seed.json && git commit -m "S&P-Seed auffrischen" && git push
 ```
