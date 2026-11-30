@@ -531,6 +531,9 @@ function renderFooter(){
     ${fmtNum(DATA.fundamentals_loaded)} Fundamentaldatensaetze
     (${fmtNum(s.fetched||0)} frisch geladen, ${fmtNum(s.from_cache||0)} aus dem Cache
     mit max. ${DATA.fundamentals_ttl_hours} h Alter${s.rate_limited ? `, ${fmtNum(s.rate_limited)} von Yahoo gedrosselt` : ''})
+    ${DATA.sp_press && DATA.sp_press.status === 'cache'
+      ? `<br>S&amp;P-Pressemeldungen aus dem Zwischenspeicher vom ${fmtTime(DATA.sp_press.fetched_at)}
+         &ndash; press.spglobal.com war beim Lauf nicht erreichbar.` : ''}
     <br>Quellen: ${(DATA.sources||[]).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a> (${esc(x.use)})`).join(' &middot; ')}`;
 }
 

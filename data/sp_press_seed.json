@@ -1,0 +1,4045 @@
+{
+ "fetched_at": "2026-11-30T20:46:06+00:00",
+ "changes": [
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "PAYC",
+   "company": "Paycom Software",
+   "sector": "Industrials",
+   "effective_date": "2026-12-02",
+   "announced_date": "2026-11-23",
+   "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "GRDN",
+   "company": "Guardian Pharmacy Services",
+   "sector": "Health Care",
+   "effective_date": "2026-12-02",
+   "announced_date": "2026-11-23",
+   "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "AES",
+   "company": "AES",
+   "sector": "Utilities",
+   "effective_date": "2026-12-02",
+   "announced_date": "2026-11-23",
+   "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "SN",
+   "company": "SharkNinja",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-12-02",
+   "announced_date": "2026-11-23",
+   "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "SN",
+   "company": "SharkNinja",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-12-02",
+   "announced_date": "2026-11-23",
+   "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "PAYC",
+   "company": "Paycom Software",
+   "sector": "Industrials",
+   "effective_date": "2026-12-02",
+   "announced_date": "2026-11-23",
+   "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "DV",
+   "company": "DoubleVerify Holdings",
+   "sector": "Communication Services",
+   "effective_date": "2026-12-01",
+   "announced_date": "2026-11-24",
+   "url": "https://press.spglobal.com/2026-11-24-Centuri-Holdings-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "HZO",
+   "company": "MarineMax",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-12-01",
+   "announced_date": "2026-11-23",
+   "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "CTRI",
+   "company": "Centuri Holdings",
+   "sector": "Industrials",
+   "effective_date": "2026-12-01",
+   "announced_date": "2026-11-24",
+   "url": "https://press.spglobal.com/2026-11-24-Centuri-Holdings-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "TGLS",
+   "company": "Tecnoglass Holdings",
+   "sector": "Industrials",
+   "effective_date": "2026-12-01",
+   "announced_date": "2026-11-23",
+   "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "VAL",
+   "company": "Valaris",
+   "sector": "Energy",
+   "effective_date": "2026-12-01",
+   "announced_date": "2026-11-23",
+   "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "RIG",
+   "company": "Transocean",
+   "sector": "Energy",
+   "effective_date": "2026-12-01",
+   "announced_date": "2026-11-23",
+   "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "ITGR",
+   "company": "Integer Holdings",
+   "sector": "Health Care",
+   "effective_date": "2026-11-19",
+   "announced_date": "2026-11-16",
+   "url": "https://press.spglobal.com/2026-11-16-SiteOne-Landscape-Supply-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "SITE",
+   "company": "SiteOne Landscape Supply",
+   "sector": "Industrials",
+   "effective_date": "2026-11-19",
+   "announced_date": "2026-11-16",
+   "url": "https://press.spglobal.com/2026-11-16-SiteOne-Landscape-Supply-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "NWE",
+   "company": "NorthWestern Energy Group",
+   "sector": "Utilities",
+   "effective_date": "2026-11-18",
+   "announced_date": "2026-11-13",
+   "url": "https://press.spglobal.com/2026-11-13-Chime-Financial-Set-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "CHYM",
+   "company": "Chime Financial",
+   "sector": "Financials",
+   "effective_date": "2026-11-18",
+   "announced_date": "2026-11-13",
+   "url": "https://press.spglobal.com/2026-11-13-Chime-Financial-Set-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "PCRX",
+   "company": "Pacira BioSciences",
+   "sector": "Health Care",
+   "effective_date": "2026-11-17",
+   "announced_date": "2026-11-11",
+   "url": "https://press.spglobal.com/2026-11-11-Ingram-Micro-Holding-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "INGM",
+   "company": "Ingram Micro Holding",
+   "sector": "Information Technology",
+   "effective_date": "2026-11-17",
+   "announced_date": "2026-11-11",
+   "url": "https://press.spglobal.com/2026-11-11-Ingram-Micro-Holding-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "ROKU",
+   "company": "Roku",
+   "sector": "Communication Services",
+   "effective_date": "2026-11-11",
+   "announced_date": "2026-11-06",
+   "url": "https://press.spglobal.com/2026-11-06-James-Hardie-Industries-Set-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "JHX",
+   "company": "James Hardie Industries",
+   "sector": "Materials",
+   "effective_date": "2026-11-11",
+   "announced_date": "2026-11-06",
+   "url": "https://press.spglobal.com/2026-11-06-James-Hardie-Industries-Set-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "GKOS",
+   "company": "Glaukos",
+   "sector": "Health Care",
+   "effective_date": "2026-11-04",
+   "announced_date": "2026-10-30",
+   "url": "https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "RAMP",
+   "company": "LiveRamp Holdings",
+   "sector": "Information Technology",
+   "effective_date": "2026-11-04",
+   "announced_date": "2026-10-30",
+   "url": "https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "MGRC",
+   "company": "McGrath RentCorp",
+   "sector": "Industrials",
+   "effective_date": "2026-11-04",
+   "announced_date": "2026-10-30",
+   "url": "https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "LOAR",
+   "company": "Loar Holdings",
+   "sector": "Industrials",
+   "effective_date": "2026-11-04",
+   "announced_date": "2026-10-30",
+   "url": "https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "KVUE",
+   "company": "Kenvue",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-11-04",
+   "announced_date": "2026-10-30",
+   "url": "https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "OKTA",
+   "company": "Okta",
+   "sector": "Information Technology",
+   "effective_date": "2026-11-04",
+   "announced_date": "2026-10-30",
+   "url": "https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "OKTA",
+   "company": "Okta",
+   "sector": "Information Technology",
+   "effective_date": "2026-11-04",
+   "announced_date": "2026-10-30",
+   "url": "https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "GKOS",
+   "company": "Glaukos",
+   "sector": "Health Care",
+   "effective_date": "2026-11-04",
+   "announced_date": "2026-10-30",
+   "url": "https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SUPN",
+   "company": "Supernus Pharmaceuticals",
+   "sector": "Health Care",
+   "effective_date": "2026-11-03",
+   "announced_date": "2026-10-28",
+   "url": "https://press.spglobal.com/2026-10-28-Updated-Effective-Date-Huron-Consulting-Group-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "HURN",
+   "company": "Huron Consulting Group",
+   "sector": "Industrials",
+   "effective_date": "2026-11-03",
+   "announced_date": "2026-10-28",
+   "url": "https://press.spglobal.com/2026-10-28-Updated-Effective-Date-Huron-Consulting-Group-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "LXP",
+   "company": "LXP Industrial Trust",
+   "sector": "Real Estate",
+   "effective_date": "2026-11-02",
+   "announced_date": "2026-10-27",
+   "url": "https://press.spglobal.com/2026-10-27-AvePoint-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SUPN",
+   "company": "Supernus Pharmaceuticals",
+   "sector": "Health Care",
+   "effective_date": "2026-11-02",
+   "announced_date": "2026-10-22",
+   "url": "https://press.spglobal.com/2026-10-22-MSG-Rangers-and-Huron-Consulting-Group-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "AVPT",
+   "company": "AvePoint",
+   "sector": "Information Technology",
+   "effective_date": "2026-11-02",
+   "announced_date": "2026-10-27",
+   "url": "https://press.spglobal.com/2026-10-27-AvePoint-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "HURN",
+   "company": "Huron Consulting Group",
+   "sector": "Industrials",
+   "effective_date": "2026-11-02",
+   "announced_date": "2026-10-22",
+   "url": "https://press.spglobal.com/2026-10-22-MSG-Rangers-and-Huron-Consulting-Group-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "ACA",
+   "company": "Arcosa",
+   "sector": "Industrials",
+   "effective_date": "2026-10-28",
+   "announced_date": "2026-10-23",
+   "url": "https://press.spglobal.com/2026-10-23-Howard-Hughes-Holdings-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "ABR",
+   "company": "Arbor Realty Trust",
+   "sector": "Financials",
+   "effective_date": "2026-10-28",
+   "announced_date": "2026-10-22",
+   "url": "https://press.spglobal.com/2026-10-22-MSG-Rangers-and-Huron-Consulting-Group-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "HHH",
+   "company": "Howard Hughes Holdings",
+   "sector": "Real Estate",
+   "effective_date": "2026-10-28",
+   "announced_date": "2026-10-23",
+   "url": "https://press.spglobal.com/2026-10-23-Howard-Hughes-Holdings-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "MSGR",
+   "company": "MSG Rangers",
+   "sector": "Communication Services",
+   "effective_date": "2026-10-27",
+   "announced_date": "2026-10-22",
+   "url": "https://press.spglobal.com/2026-10-22-MSG-Rangers-and-Huron-Consulting-Group-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "BLFS",
+   "company": "BioLife Solutions",
+   "sector": "Health Care",
+   "effective_date": "2026-10-08",
+   "announced_date": "2026-10-05",
+   "url": "https://press.spglobal.com/2026-10-05-Freshworks-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "FRSH",
+   "company": "Freshworks",
+   "sector": "Information Technology",
+   "effective_date": "2026-10-08",
+   "announced_date": "2026-10-05",
+   "url": "https://press.spglobal.com/2026-10-05-Freshworks-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "FORM",
+   "company": "Formfactor",
+   "sector": "Information Technology",
+   "effective_date": "2026-10-06",
+   "announced_date": "2026-10-01",
+   "url": "https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "QRVO",
+   "company": "Qorvo",
+   "sector": "Information Technology",
+   "effective_date": "2026-10-06",
+   "announced_date": "2026-10-01",
+   "url": "https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "WK",
+   "company": "Workiva",
+   "sector": "Information Technology",
+   "effective_date": "2026-10-06",
+   "announced_date": "2026-10-01",
+   "url": "https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "OLN",
+   "company": "Olin",
+   "sector": "Materials",
+   "effective_date": "2026-10-06",
+   "announced_date": "2026-10-01",
+   "url": "https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "CTVA",
+   "company": "Corteva",
+   "sector": "Materials",
+   "effective_date": "2026-10-06",
+   "announced_date": "2026-10-01",
+   "url": "https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "WBD",
+   "company": "Warner Bros. Discovery",
+   "sector": "Communication Services",
+   "effective_date": "2026-10-06",
+   "announced_date": "2026-10-01",
+   "url": "https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "TWLO",
+   "company": "Twilio",
+   "sector": "Information Technology",
+   "effective_date": "2026-10-06",
+   "announced_date": "2026-10-01",
+   "url": "https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "TWLO",
+   "company": "Twilio",
+   "sector": "Information Technology",
+   "effective_date": "2026-10-06",
+   "announced_date": "2026-10-01",
+   "url": "https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "OLN",
+   "company": "Olin",
+   "sector": "Materials",
+   "effective_date": "2026-10-06",
+   "announced_date": "2026-10-01",
+   "url": "https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "FORM",
+   "company": "Formfactor",
+   "sector": "Information Technology",
+   "effective_date": "2026-10-06",
+   "announced_date": "2026-10-01",
+   "url": "https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "CTVA",
+   "company": "Corteva",
+   "sector": "Materials",
+   "effective_date": "2026-10-06",
+   "announced_date": "2026-10-01",
+   "url": "https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "VYLR",
+   "company": "Vylor",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-10-01",
+   "announced_date": "2026-10-01",
+   "url": "https://press.spglobal.com/2026-10-01-Vylor-Added-to-the-S-P-500-Twilio-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "NABL",
+   "company": "N-able",
+   "sector": "Information Technology",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SHEN",
+   "company": "Shenandoah Telecommunications",
+   "sector": "Communication Services",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "MATW",
+   "company": "Matthews Intl",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "VRRM",
+   "company": "Verra Mobility",
+   "sector": "Industrials",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "FBRT",
+   "company": "Franklin BSP Realty Trust",
+   "sector": "Financials",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "NXRT",
+   "company": "NexPoint Residential Trust",
+   "sector": "Real Estate",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "AMSF",
+   "company": "Amerisafe",
+   "sector": "Financials",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "CCOI",
+   "company": "Cogent Communications Holdings",
+   "sector": "Communication Services",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "CORT",
+   "company": "Corcept Therapeutics",
+   "sector": "Health Care",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "EAT",
+   "company": "Brinker Intl",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "HRI",
+   "company": "Herc Holdings",
+   "sector": "Industrials",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "DK",
+   "company": "Delek US Holdings",
+   "sector": "Energy",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "AXTI",
+   "company": "AXT",
+   "sector": "Information Technology",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "ARQT",
+   "company": "Arcutis Biotherapeutics",
+   "sector": "Health Care",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "ATRC",
+   "company": "AtriCure",
+   "sector": "Health Care",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "CPRI",
+   "company": "Capri Holdings",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "SAM",
+   "company": "Boston Beer",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "TAP",
+   "company": "Molson Coors Beverage",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "TTD",
+   "company": "The Trade Desk",
+   "sector": "Communication Services",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "BLDR",
+   "company": "Builders FirstSource",
+   "sector": "Industrials",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "TAP",
+   "company": "Molson Coors Beverage",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "TTD",
+   "company": "The Trade Desk",
+   "sector": "Communication Services",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "BLDR",
+   "company": "Builders FirstSource",
+   "sector": "Industrials",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "BE",
+   "company": "Bloom Energy",
+   "sector": "Industrials",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "P",
+   "company": "Everpure",
+   "sector": "Information Technology",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "ILMN",
+   "company": "Illumina",
+   "sector": "Health Care",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "SAM",
+   "company": "Boston Beer",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "CPRI",
+   "company": "Capri Holdings",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "P",
+   "company": "Everpure",
+   "sector": "Information Technology",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "ILMN",
+   "company": "Illumina",
+   "sector": "Health Care",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "HUBS",
+   "company": "HubSpot",
+   "sector": "Information Technology",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "AGNC",
+   "company": "AGNC Investment",
+   "sector": "Financials",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "CORT",
+   "company": "Corcept Therapeutics",
+   "sector": "Health Care",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "EAT",
+   "company": "Brinker Intl",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "deletion",
+   "ticker": "HONA",
+   "company": "Honeywell Aerospace",
+   "sector": "Industrials",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "deletion",
+   "ticker": "NKE",
+   "company": "NIKE",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "deletion",
+   "ticker": "SPG",
+   "company": "Simon Property Group",
+   "sector": "Real Estate",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "deletion",
+   "ticker": "CL",
+   "company": "Colgate-Palmolive",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "addition",
+   "ticker": "DELL",
+   "company": "Dell Technologies",
+   "sector": "Information Technology",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "addition",
+   "ticker": "PANW",
+   "company": "Palo Alto Networks",
+   "sector": "Information Technology",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "addition",
+   "ticker": "ANET",
+   "company": "Arista Networks",
+   "sector": "Information Technology",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "addition",
+   "ticker": "SNDK",
+   "company": "Sandisk",
+   "sector": "Information Technology",
+   "effective_date": "2026-09-21",
+   "announced_date": "2026-09-04",
+   "url": "https://press.spglobal.com/2026-09-04-Bloom-Energy,-Illumina,-and-Everpure-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "LEG",
+   "company": "Leggett & Platt",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-08-31",
+   "announced_date": "2026-08-26",
+   "url": "https://press.spglobal.com/2026-08-26-Tenable-Holdings-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "TENB",
+   "company": "Tenable Holdings",
+   "sector": "Information Technology",
+   "effective_date": "2026-08-31",
+   "announced_date": "2026-08-26",
+   "url": "https://press.spglobal.com/2026-08-26-Tenable-Holdings-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "WBS",
+   "company": "Webster Financial",
+   "sector": "Financials",
+   "effective_date": "2026-08-20",
+   "announced_date": "2026-08-13",
+   "url": "https://press.spglobal.com/2026-08-13-Reddit-Set-to-Join-S-P-500-and-Sun-Communities-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "SUI",
+   "company": "Sun Communities",
+   "sector": "Real Estate",
+   "effective_date": "2026-08-20",
+   "announced_date": "2026-08-13",
+   "url": "https://press.spglobal.com/2026-08-13-Reddit-Set-to-Join-S-P-500-and-Sun-Communities-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "AVB",
+   "company": "AvalonBay Communities",
+   "sector": "Financials",
+   "effective_date": "2026-08-18",
+   "announced_date": "2026-08-13",
+   "url": "https://press.spglobal.com/2026-08-13-Reddit-Set-to-Join-S-P-500-and-Sun-Communities-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "RDDT",
+   "company": "Reddit",
+   "sector": "Communication Services",
+   "effective_date": "2026-08-18",
+   "announced_date": "2026-08-13",
+   "url": "https://press.spglobal.com/2026-08-13-Reddit-Set-to-Join-S-P-500-and-Sun-Communities-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "HTZ",
+   "company": "Hertz Global Holdings",
+   "sector": "Industrials",
+   "effective_date": "2026-08-05",
+   "announced_date": "2026-07-31",
+   "url": "https://press.spglobal.com/2026-07-31-Ferguson-Enterprises-Set-to-Join-S-P-500-and-ADI-Global-Distribution-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "EA",
+   "company": "Electronic Arts",
+   "sector": "Communication Services",
+   "effective_date": "2026-08-05",
+   "announced_date": "2026-07-31",
+   "url": "https://press.spglobal.com/2026-07-31-Ferguson-Enterprises-Set-to-Join-S-P-500-and-ADI-Global-Distribution-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "FERG",
+   "company": "Ferguson Enterprises",
+   "sector": "Industrials",
+   "effective_date": "2026-08-05",
+   "announced_date": "2026-07-31",
+   "url": "https://press.spglobal.com/2026-07-31-Ferguson-Enterprises-Set-to-Join-S-P-500-and-ADI-Global-Distribution-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "ADIG",
+   "company": "ADI Global Distribution",
+   "sector": "Information Technology",
+   "effective_date": "2026-08-04",
+   "announced_date": "2026-07-31",
+   "url": "https://press.spglobal.com/2026-07-31-Ferguson-Enterprises-Set-to-Join-S-P-500-and-ADI-Global-Distribution-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "TWO",
+   "company": "Two Harbors Investment",
+   "sector": "Financials",
+   "effective_date": "2026-08-03",
+   "announced_date": "2026-07-29",
+   "url": "https://press.spglobal.com/2026-07-29-Five9-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "FIVN",
+   "company": "Five9",
+   "sector": "Information Technology",
+   "effective_date": "2026-08-03",
+   "announced_date": "2026-07-29",
+   "url": "https://press.spglobal.com/2026-07-29-Five9-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "AVNS",
+   "company": "Avanos Medical",
+   "sector": "Health Care",
+   "effective_date": "2026-07-27",
+   "announced_date": "2026-07-20",
+   "url": "https://press.spglobal.com/2026-07-20-Krystal-Biotech-Set-to-Join-S-P-MidCap-400-Tutor-Perini-and-V2X-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "VVX",
+   "company": "V2X",
+   "sector": "Industrials",
+   "effective_date": "2026-07-27",
+   "announced_date": "2026-07-20",
+   "url": "https://press.spglobal.com/2026-07-20-Krystal-Biotech-Set-to-Join-S-P-MidCap-400-Tutor-Perini-and-V2X-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "KRYS",
+   "company": "Krystal Biotech",
+   "sector": "Health Care",
+   "effective_date": "2026-07-24",
+   "announced_date": "2026-07-20",
+   "url": "https://press.spglobal.com/2026-07-20-Krystal-Biotech-Set-to-Join-S-P-MidCap-400-Tutor-Perini-and-V2X-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "TPC",
+   "company": "Tutor Perini Corp",
+   "sector": "Industrials",
+   "effective_date": "2026-07-24",
+   "announced_date": "2026-07-20",
+   "url": "https://press.spglobal.com/2026-07-20-Krystal-Biotech-Set-to-Join-S-P-MidCap-400-Tutor-Perini-and-V2X-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "TMHC",
+   "company": "Taylor Morrison Home",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-07-24",
+   "announced_date": "2026-07-20",
+   "url": "https://press.spglobal.com/2026-07-20-Krystal-Biotech-Set-to-Join-S-P-MidCap-400-Tutor-Perini-and-V2X-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "KRYS",
+   "company": "Krystal Biotech",
+   "sector": "Health Care",
+   "effective_date": "2026-07-24",
+   "announced_date": "2026-07-20",
+   "url": "https://press.spglobal.com/2026-07-20-Krystal-Biotech-Set-to-Join-S-P-MidCap-400-Tutor-Perini-and-V2X-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "MOH",
+   "company": "Molina Healthcare",
+   "sector": "Health Care",
+   "effective_date": "2026-07-22",
+   "announced_date": "2026-07-16",
+   "url": "https://press.spglobal.com/2026-07-16-Molina-Healthcare-Set-to-Join-S-P-MidCap-400-and-Construction-Partners-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "ROAD",
+   "company": "Construction Partners",
+   "sector": "Industrials",
+   "effective_date": "2026-07-22",
+   "announced_date": "2026-07-16",
+   "url": "https://press.spglobal.com/2026-07-16-Molina-Healthcare-Set-to-Join-S-P-MidCap-400-and-Construction-Partners-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "NSA",
+   "company": "National Storage Affiliates Trust",
+   "sector": "Real Estate",
+   "effective_date": "2026-07-22",
+   "announced_date": "2026-07-16",
+   "url": "https://press.spglobal.com/2026-07-16-Molina-Healthcare-Set-to-Join-S-P-MidCap-400-and-Construction-Partners-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "MOH",
+   "company": "Molina Healthcare",
+   "sector": "Health Care",
+   "effective_date": "2026-07-22",
+   "announced_date": "2026-07-16",
+   "url": "https://press.spglobal.com/2026-07-16-Molina-Healthcare-Set-to-Join-S-P-MidCap-400-and-Construction-Partners-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "BTSG",
+   "company": "BrightSpring Health Services",
+   "sector": "Health Care",
+   "effective_date": "2026-07-17",
+   "announced_date": "2026-07-14",
+   "url": "https://press.spglobal.com/2026-07-14-BrightSpring-Health-Services-Set-to-Join-S-P-MidCap-400-and-Karman-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "KRMN",
+   "company": "Karman Holdings",
+   "sector": "Industrials",
+   "effective_date": "2026-07-17",
+   "announced_date": "2026-07-14",
+   "url": "https://press.spglobal.com/2026-07-14-BrightSpring-Health-Services-Set-to-Join-S-P-MidCap-400-and-Karman-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "GTLS",
+   "company": "Chart Industries",
+   "sector": "Industrials",
+   "effective_date": "2026-07-17",
+   "announced_date": "2026-07-14",
+   "url": "https://press.spglobal.com/2026-07-14-BrightSpring-Health-Services-Set-to-Join-S-P-MidCap-400-and-Karman-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "BTSG",
+   "company": "BrightSpring Health Services",
+   "sector": "Health Care",
+   "effective_date": "2026-07-17",
+   "announced_date": "2026-07-14",
+   "url": "https://press.spglobal.com/2026-07-14-BrightSpring-Health-Services-Set-to-Join-S-P-MidCap-400-and-Karman-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "CPRX",
+   "company": "Catalyst Pharmaceuticals",
+   "sector": "Health Care",
+   "effective_date": "2026-07-15",
+   "announced_date": "2026-07-09",
+   "url": "https://press.spglobal.com/2026-07-09-Solaris-Energy-Infrastructure-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "SEI",
+   "company": "Solaris Energy Infrastructure",
+   "sector": "Energy",
+   "effective_date": "2026-07-15",
+   "announced_date": "2026-07-09",
+   "url": "https://press.spglobal.com/2026-07-09-Solaris-Energy-Infrastructure-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "WSR",
+   "company": "Whitestone REIT",
+   "sector": "Real Estate",
+   "effective_date": "2026-07-14",
+   "announced_date": "2026-07-02",
+   "url": "https://press.spglobal.com/2026-07-02-Midera-Food-Processing-and-Centrus-Energy-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "LEU",
+   "company": "Centrus Energy",
+   "sector": "Energy",
+   "effective_date": "2026-07-14",
+   "announced_date": "2026-07-02",
+   "url": "https://press.spglobal.com/2026-07-02-Midera-Food-Processing-and-Centrus-Energy-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "RWT",
+   "company": "Redwood Trust Inc",
+   "sector": "Financials",
+   "effective_date": "2026-07-08",
+   "announced_date": "2026-07-02",
+   "url": "https://press.spglobal.com/2026-07-02-Midera-Food-Processing-and-Centrus-Energy-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "MFP",
+   "company": "Midera Food Processing",
+   "sector": "Industrials",
+   "effective_date": "2026-07-08",
+   "announced_date": "2026-07-02",
+   "url": "https://press.spglobal.com/2026-07-02-Midera-Food-Processing-and-Centrus-Energy-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "STEL",
+   "company": "Stellar Bancorp",
+   "sector": "Financials",
+   "effective_date": "2026-07-06",
+   "announced_date": "2026-06-30",
+   "url": "https://press.spglobal.com/2026-06-30-Allison-Transmission-Holdings-Set-to-Join-S-P-MidCap-400-and-Goodyear-Tire-Rubber-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "GT",
+   "company": "Goodyear Tire & Rubber",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-07-06",
+   "announced_date": "2026-06-30",
+   "url": "https://press.spglobal.com/2026-06-30-Allison-Transmission-Holdings-Set-to-Join-S-P-MidCap-400-and-Goodyear-Tire-Rubber-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "GT",
+   "company": "Goodyear Tire & Rubber",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-07-06",
+   "announced_date": "2026-06-30",
+   "url": "https://press.spglobal.com/2026-06-30-Allison-Transmission-Holdings-Set-to-Join-S-P-MidCap-400-and-Goodyear-Tire-Rubber-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "ALSN",
+   "company": "Allison Transmission",
+   "sector": "Industrials",
+   "effective_date": "2026-07-06",
+   "announced_date": "2026-06-30",
+   "url": "https://press.spglobal.com/2026-06-30-Allison-Transmission-Holdings-Set-to-Join-S-P-MidCap-400-and-Goodyear-Tire-Rubber-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "CLB",
+   "company": "Core Laboratories",
+   "sector": "Energy",
+   "effective_date": "2026-07-02",
+   "announced_date": "2026-06-26",
+   "url": "https://press.spglobal.com/2026-06-26-Gulfport-Energy-and-Mobility-Global-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "MBGL",
+   "company": "Mobility Global",
+   "sector": "Industrials",
+   "effective_date": "2026-07-02",
+   "announced_date": "2026-06-26",
+   "url": "https://press.spglobal.com/2026-06-26-Gulfport-Energy-and-Mobility-Global-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SEM",
+   "company": "Select Medical Holdings",
+   "sector": "Health Care",
+   "effective_date": "2026-07-01",
+   "announced_date": "2026-06-26",
+   "url": "https://press.spglobal.com/2026-06-26-Gulfport-Energy-and-Mobility-Global-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "GPOR",
+   "company": "Gulfport Energy",
+   "sector": "Energy",
+   "effective_date": "2026-07-01",
+   "announced_date": "2026-06-26",
+   "url": "https://press.spglobal.com/2026-06-26-Gulfport-Energy-and-Mobility-Global-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "BLD",
+   "company": "TopBuild Corp",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-07-01",
+   "announced_date": "2026-06-23",
+   "url": "https://press.spglobal.com/2026-06-23-Honeywell-Aerospace-Set-to-Join-S-P-500-S-P-100-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "JHG",
+   "company": "Janus Henderson Group",
+   "sector": "Financials",
+   "effective_date": "2026-07-01",
+   "announced_date": "2026-06-23",
+   "url": "https://press.spglobal.com/2026-06-23-Honeywell-Aerospace-Set-to-Join-S-P-500-S-P-100-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "TOST",
+   "company": "Toast",
+   "sector": "Financials",
+   "effective_date": "2026-07-01",
+   "announced_date": "2026-06-23",
+   "url": "https://press.spglobal.com/2026-06-23-Honeywell-Aerospace-Set-to-Join-S-P-500-S-P-100-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "IESC",
+   "company": "IES Holdings",
+   "sector": "Industrials",
+   "effective_date": "2026-07-01",
+   "announced_date": "2026-06-23",
+   "url": "https://press.spglobal.com/2026-06-23-Honeywell-Aerospace-Set-to-Join-S-P-500-S-P-100-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "GDYN",
+   "company": "Grid Dynamics Holdings",
+   "sector": "Information Technology",
+   "effective_date": "2026-06-30",
+   "announced_date": "2026-06-23",
+   "url": "https://press.spglobal.com/2026-06-23-Honeywell-Aerospace-Set-to-Join-S-P-500-S-P-100-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "ARI",
+   "company": "Apollo Commercial Real Estate Finance",
+   "sector": "Financials",
+   "effective_date": "2026-06-30",
+   "announced_date": "2026-06-23",
+   "url": "https://press.spglobal.com/2026-06-23-Honeywell-Aerospace-Set-to-Join-S-P-500-S-P-100-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "CAG",
+   "company": "Conagra Brands",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-06-30",
+   "announced_date": "2026-06-23",
+   "url": "https://press.spglobal.com/2026-06-23-Honeywell-Aerospace-Set-to-Join-S-P-500-S-P-100-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "NHI",
+   "company": "National Health Investors",
+   "sector": "Real Estate",
+   "effective_date": "2026-06-30",
+   "announced_date": "2026-06-23",
+   "url": "https://press.spglobal.com/2026-06-23-Honeywell-Aerospace-Set-to-Join-S-P-500-S-P-100-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "CAG",
+   "company": "Conagra Brands",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-06-30",
+   "announced_date": "2026-06-23",
+   "url": "https://press.spglobal.com/2026-06-23-Honeywell-Aerospace-Set-to-Join-S-P-500-S-P-100-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "deletion",
+   "ticker": "HON",
+   "company": "Honeywell International",
+   "sector": "Industrials",
+   "effective_date": "2026-06-30",
+   "announced_date": "2026-06-23",
+   "url": "https://press.spglobal.com/2026-06-23-Honeywell-Aerospace-Set-to-Join-S-P-500-S-P-100-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "PRA",
+   "company": "ProAssurance",
+   "sector": "Financials",
+   "effective_date": "2026-06-29",
+   "announced_date": "2026-06-24",
+   "url": "https://press.spglobal.com/2026-06-24-NETSTREIT-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "NTST",
+   "company": "NETSTREIT",
+   "sector": "Real Estate",
+   "effective_date": "2026-06-29",
+   "announced_date": "2026-06-24",
+   "url": "https://press.spglobal.com/2026-06-24-NETSTREIT-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "HONA",
+   "company": "Honeywell Aerospace",
+   "sector": "Industrials",
+   "effective_date": "2026-06-29",
+   "announced_date": "2026-06-23",
+   "url": "https://press.spglobal.com/2026-06-23-Honeywell-Aerospace-Set-to-Join-S-P-500-S-P-100-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "addition",
+   "ticker": "HONA",
+   "company": "Honeywell Aerospace",
+   "sector": "Industrials",
+   "effective_date": "2026-06-29",
+   "announced_date": "2026-06-23",
+   "url": "https://press.spglobal.com/2026-06-23-Honeywell-Aerospace-Set-to-Join-S-P-500-S-P-100-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "EMBC",
+   "company": "Embecta",
+   "sector": "Health Care",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "UHT",
+   "company": "Universal Health Realty Trust",
+   "sector": "Real Estate",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SMTC",
+   "company": "Semtech",
+   "sector": "Information Technology",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SANM",
+   "company": "Sanmina",
+   "sector": "Information Technology",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "VIAV",
+   "company": "Viavi Solutions",
+   "sector": "Information Technology",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "OXM",
+   "company": "Oxford Industries",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "GOGO",
+   "company": "Gogo",
+   "sector": "Communication Services",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "PRAA",
+   "company": "PRA Group",
+   "sector": "Financials",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "IIIN",
+   "company": "Insteel Industries",
+   "sector": "Industrials",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "ETD",
+   "company": "Ethan Allen Interiors",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "CTKB",
+   "company": "Cytek Biosciences",
+   "sector": "Health Care",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "MNRO",
+   "company": "Monro",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "VITL",
+   "company": "Vital Farms",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "CABO",
+   "company": "Cable One",
+   "sector": "Communication Services",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "FWRD",
+   "company": "Forward Air",
+   "sector": "Industrials",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "POOL",
+   "company": "Pool",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "CPB",
+   "company": "The Campbell's Company",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "COTY",
+   "company": "Coty",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "CNXC",
+   "company": "Concentrix",
+   "sector": "Industrials",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "BLKB",
+   "company": "Blackbaud",
+   "sector": "Information Technology",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "CACC",
+   "company": "Credit Acceptance",
+   "sector": "Financials",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "LAZ",
+   "company": "Lazard",
+   "sector": "Financials",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "EBC",
+   "company": "Eastern Bankshares",
+   "sector": "Financials",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "WSBC",
+   "company": "Wesbanco",
+   "sector": "Financials",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "WRBY",
+   "company": "Warby Parker",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "NIC",
+   "company": "Nicolet Bankshares",
+   "sector": "Financials",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "LQDA",
+   "company": "Liquidia",
+   "sector": "Health Care",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "RSI",
+   "company": "Rush Street Interactive",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "USLM",
+   "company": "United States Lime & Minerals",
+   "sector": "Materials",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "IVT",
+   "company": "InvenTrust Properties",
+   "sector": "Real Estate",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "POOL",
+   "company": "Pool Corp",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "CPB",
+   "company": "The Campbell's Company",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "MRVL",
+   "company": "Marvell Technology",
+   "sector": "Information Technology",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "FLEX",
+   "company": "Flex",
+   "sector": "Information Technology",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "FLEX",
+   "company": "Flex",
+   "sector": "Information Technology",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "BRBR",
+   "company": "BellRing Brands",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "COTY",
+   "company": "Coty",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "CNXC",
+   "company": "Concentrix",
+   "sector": "Industrials",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "BLKB",
+   "company": "Blackbaud",
+   "sector": "Information Technology",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "ROKU",
+   "company": "Roku",
+   "sector": "Communication Services",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "CDE",
+   "company": "Coeur Mining",
+   "sector": "Materials",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "SMTC",
+   "company": "Semtech",
+   "sector": "Information Technology",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "SANM",
+   "company": "Sanmina",
+   "sector": "Information Technology",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "VIAV",
+   "company": "Viavi Solutions",
+   "sector": "Information Technology",
+   "effective_date": "2026-06-22",
+   "announced_date": "2026-06-05",
+   "url": "https://press.spglobal.com/2026-06-05-Marvell-Technology-and-Flex-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "KW",
+   "company": "Kennedy-Wilson Holdings",
+   "sector": "Real Estate",
+   "effective_date": "2026-06-16",
+   "announced_date": "2026-06-11",
+   "url": "https://press.spglobal.com/2026-06-11-First-Advantage-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "FA",
+   "company": "First Advantage",
+   "sector": "Industrials",
+   "effective_date": "2026-06-16",
+   "announced_date": "2026-06-11",
+   "url": "https://press.spglobal.com/2026-06-11-First-Advantage-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "MASI",
+   "company": "Masimo",
+   "sector": "Health Care",
+   "effective_date": "2026-06-11",
+   "announced_date": "2026-06-08",
+   "url": "https://press.spglobal.com/2026-06-08-Sirius-XM-Holdings-Set-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "SIRI",
+   "company": "Sirius XM Holdings",
+   "sector": "Communication Services",
+   "effective_date": "2026-06-11",
+   "announced_date": "2026-06-08",
+   "url": "https://press.spglobal.com/2026-06-08-Sirius-XM-Holdings-Set-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SSTK",
+   "company": "ShutterStock",
+   "sector": "Communication Services",
+   "effective_date": "2026-06-02",
+   "announced_date": "2026-05-27",
+   "url": "https://press.spglobal.com/2026-05-27-FedEx-Freight-Holding-Company-Set-to-Join-S-P-500-EPAM-Systems-and-Dave-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "AMWD",
+   "company": "American Woodmark",
+   "sector": "Industrials",
+   "effective_date": "2026-06-01",
+   "announced_date": "2026-05-27",
+   "url": "https://press.spglobal.com/2026-05-27-FedEx-Freight-Holding-Company-Set-to-Join-S-P-500-EPAM-Systems-and-Dave-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "DAVE",
+   "company": "Dave",
+   "sector": "Financials",
+   "effective_date": "2026-06-01",
+   "announced_date": "2026-05-27",
+   "url": "https://press.spglobal.com/2026-05-27-FedEx-Freight-Holding-Company-Set-to-Join-S-P-500-EPAM-Systems-and-Dave-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "FDXF",
+   "company": "FedEx Freight",
+   "sector": "Industrials",
+   "effective_date": "2026-06-01",
+   "announced_date": "2026-05-27",
+   "url": "https://press.spglobal.com/2026-05-27-FedEx-Freight-Holding-Company-Set-to-Join-S-P-500-EPAM-Systems-and-Dave-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "VRE",
+   "company": "Veris Residential",
+   "sector": "Real Estate",
+   "effective_date": "2026-05-27",
+   "announced_date": "2026-05-21",
+   "url": "https://press.spglobal.com/2026-05-21-Universal-Technical-Institute-and-Peloton-Interactive-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "NVRI",
+   "company": "Enviri Corporation",
+   "sector": "Industrials",
+   "effective_date": "2026-05-27",
+   "announced_date": "2026-05-21",
+   "url": "https://press.spglobal.com/2026-05-21-Universal-Technical-Institute-and-Peloton-Interactive-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "UTI",
+   "company": "Universal Technical Institute",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-05-27",
+   "announced_date": "2026-05-21",
+   "url": "https://press.spglobal.com/2026-05-21-Universal-Technical-Institute-and-Peloton-Interactive-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "PTON",
+   "company": "Peloton Interactive",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-05-27",
+   "announced_date": "2026-05-21",
+   "url": "https://press.spglobal.com/2026-05-21-Universal-Technical-Institute-and-Peloton-Interactive-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "MCW",
+   "company": "Mister Car Wash",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-05-19",
+   "announced_date": "2026-05-13",
+   "url": "https://press.spglobal.com/2026-05-13-SharkNinja-Set-to-Join-S-P-MidCap-400-Flowers-Foods-and-F-G-Annuities-Life-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "FG",
+   "company": "F&G Annuities & Life",
+   "sector": "Financials",
+   "effective_date": "2026-05-19",
+   "announced_date": "2026-05-13",
+   "url": "https://press.spglobal.com/2026-05-13-SharkNinja-Set-to-Join-S-P-MidCap-400-Flowers-Foods-and-F-G-Annuities-Life-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "CSGS",
+   "company": "CSG Systems Intl",
+   "sector": "Industrials",
+   "effective_date": "2026-05-18",
+   "announced_date": "2026-05-13",
+   "url": "https://press.spglobal.com/2026-05-13-SharkNinja-Set-to-Join-S-P-MidCap-400-Flowers-Foods-and-F-G-Annuities-Life-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "FLO",
+   "company": "Flowers Foods",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-05-18",
+   "announced_date": "2026-05-13",
+   "url": "https://press.spglobal.com/2026-05-13-SharkNinja-Set-to-Join-S-P-MidCap-400-Flowers-Foods-and-F-G-Annuities-Life-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "FLO",
+   "company": "Flowers Foods",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-05-18",
+   "announced_date": "2026-05-13",
+   "url": "https://press.spglobal.com/2026-05-13-SharkNinja-Set-to-Join-S-P-MidCap-400-Flowers-Foods-and-F-G-Annuities-Life-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "SN",
+   "company": "SharkNinja",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-05-18",
+   "announced_date": "2026-05-13",
+   "url": "https://press.spglobal.com/2026-05-13-SharkNinja-Set-to-Join-S-P-MidCap-400-Flowers-Foods-and-F-G-Annuities-Life-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SNCY",
+   "company": "Sun Country Airlines Holdings",
+   "sector": "Industrials",
+   "effective_date": "2026-05-14",
+   "announced_date": "2026-05-11",
+   "url": "https://press.spglobal.com/2026-05-11-Alignment-Healthcare-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "TPH",
+   "company": "Tri Pointe Homes",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-05-14",
+   "announced_date": "2026-05-07",
+   "url": "https://press.spglobal.com/2026-05-07-Bright-Horizons-Family-Solutions-and-Remitly-Global-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "APLS",
+   "company": "Apellis Pharmaceuticals",
+   "sector": "Health Care",
+   "effective_date": "2026-05-14",
+   "announced_date": "2026-05-07",
+   "url": "https://press.spglobal.com/2026-05-07-Bright-Horizons-Family-Solutions-and-Remitly-Global-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "ALHC",
+   "company": "Alignment Healthcare",
+   "sector": "Health Care",
+   "effective_date": "2026-05-14",
+   "announced_date": "2026-05-11",
+   "url": "https://press.spglobal.com/2026-05-11-Alignment-Healthcare-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "BFAM",
+   "company": "Bright Horizons Family Solutions",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-05-14",
+   "announced_date": "2026-05-07",
+   "url": "https://press.spglobal.com/2026-05-07-Bright-Horizons-Family-Solutions-and-Remitly-Global-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "RELY",
+   "company": "Remitly Global",
+   "sector": "Financials",
+   "effective_date": "2026-05-14",
+   "announced_date": "2026-05-07",
+   "url": "https://press.spglobal.com/2026-05-07-Bright-Horizons-Family-Solutions-and-Remitly-Global-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "CTRA",
+   "company": "Coterra Energy",
+   "sector": "Energy",
+   "effective_date": "2026-05-07",
+   "announced_date": "2026-04-30",
+   "url": "https://press.spglobal.com/2026-04-30-Veeva-Systems-Set-to-Join-S-P-500"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "VEEV",
+   "company": "Veeva Systems",
+   "sector": "Health Care",
+   "effective_date": "2026-05-07",
+   "announced_date": "2026-04-30",
+   "url": "https://press.spglobal.com/2026-04-30-Veeva-Systems-Set-to-Join-S-P-500"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "GDEN",
+   "company": "Golden Entertainment",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-05-01",
+   "announced_date": "2026-04-27",
+   "url": "https://press.spglobal.com/2026-04-27-LifeStance-Health-Group-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "LFST",
+   "company": "LifeStance Health Group",
+   "sector": "Health Care",
+   "effective_date": "2026-05-01",
+   "announced_date": "2026-04-27",
+   "url": "https://press.spglobal.com/2026-04-27-LifeStance-Health-Group-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SEE",
+   "company": "Sealed Air",
+   "sector": "Materials",
+   "effective_date": "2026-04-10",
+   "announced_date": "2026-04-07",
+   "url": "https://press.spglobal.com/2026-04-07-Diebold-Nixdorf-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "DBD",
+   "company": "Diebold Nixdorf",
+   "sector": "Information Technology",
+   "effective_date": "2026-04-10",
+   "announced_date": "2026-04-07",
+   "url": "https://press.spglobal.com/2026-04-07-Diebold-Nixdorf-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "DOCN",
+   "company": "DigitalOcean Holdings",
+   "sector": "Information Technology",
+   "effective_date": "2026-04-09",
+   "announced_date": "2026-04-06",
+   "url": "https://press.spglobal.com/2026-04-06-Caseys-General-Stores-Set-to-Join-S-P-500-DigitalOcean-Holdings-to-Join-S-P-MidCap-400-Broadstone-Net-Lease-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "AL",
+   "company": "Air Lease",
+   "sector": "Industrials",
+   "effective_date": "2026-04-09",
+   "announced_date": "2026-04-02",
+   "url": "https://press.spglobal.com/2026-04-02-Atmus-Filtration-Technologies-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "BNL",
+   "company": "Broadstone Net Lease",
+   "sector": "Real Estate",
+   "effective_date": "2026-04-09",
+   "announced_date": "2026-04-06",
+   "url": "https://press.spglobal.com/2026-04-06-Caseys-General-Stores-Set-to-Join-S-P-500-DigitalOcean-Holdings-to-Join-S-P-MidCap-400-Broadstone-Net-Lease-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "ATMU",
+   "company": "Atmus Filtration Technologies",
+   "sector": "Industrials",
+   "effective_date": "2026-04-09",
+   "announced_date": "2026-04-02",
+   "url": "https://press.spglobal.com/2026-04-02-Atmus-Filtration-Technologies-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "HOLX",
+   "company": "Hologic",
+   "sector": "Health Care",
+   "effective_date": "2026-04-09",
+   "announced_date": "2026-04-06",
+   "url": "https://press.spglobal.com/2026-04-06-Caseys-General-Stores-Set-to-Join-S-P-500-DigitalOcean-Holdings-to-Join-S-P-MidCap-400-Broadstone-Net-Lease-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "CASY",
+   "company": "Casey's General Stores",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-04-09",
+   "announced_date": "2026-04-06",
+   "url": "https://press.spglobal.com/2026-04-06-Caseys-General-Stores-Set-to-Join-S-P-500-DigitalOcean-Holdings-to-Join-S-P-MidCap-400-Broadstone-Net-Lease-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "CASY",
+   "company": "Casey's General Stores",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-04-09",
+   "announced_date": "2026-04-06",
+   "url": "https://press.spglobal.com/2026-04-06-Caseys-General-Stores-Set-to-Join-S-P-500-DigitalOcean-Holdings-to-Join-S-P-MidCap-400-Broadstone-Net-Lease-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "DOCN",
+   "company": "DigitalOcean Holdings",
+   "sector": "Information Technology",
+   "effective_date": "2026-04-09",
+   "announced_date": "2026-04-06",
+   "url": "https://press.spglobal.com/2026-04-06-Caseys-General-Stores-Set-to-Join-S-P-500-DigitalOcean-Holdings-to-Join-S-P-MidCap-400-Broadstone-Net-Lease-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "TWI",
+   "company": "Titan International",
+   "sector": "Industrials",
+   "effective_date": "2026-04-02",
+   "announced_date": "2026-03-30",
+   "url": "https://press.spglobal.com/2026-03-30-Versigent-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "VGNT",
+   "company": "Versigent",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-04-02",
+   "announced_date": "2026-03-30",
+   "url": "https://press.spglobal.com/2026-03-30-Versigent-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "TGNA",
+   "company": "TEGNA",
+   "sector": "Communication Services",
+   "effective_date": "2026-03-25",
+   "announced_date": "2026-03-20",
+   "url": "https://press.spglobal.com/2026-03-20-The-Vita-Coco-Company-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "COCO",
+   "company": "The Vita Coco Company",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-03-25",
+   "announced_date": "2026-03-20",
+   "url": "https://press.spglobal.com/2026-03-20-The-Vita-Coco-Company-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SOLS",
+   "company": "Solstice Advanced Materials",
+   "sector": "Materials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SITM",
+   "company": "SiTime",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "MOG-A",
+   "company": "Moog",
+   "sector": "Industrials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "IDCC",
+   "company": "InterDigital",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "VICR",
+   "company": "Vicor Corp",
+   "sector": "Industrials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "CTRE",
+   "company": "CareTrust REIT",
+   "sector": "Real Estate",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "PLAY",
+   "company": "Dave & Buster's Entertainment",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SXC",
+   "company": "SunCoke Energy",
+   "sector": "Materials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "AHRT",
+   "company": "AH Realty Trust",
+   "sector": "Real Estate",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "INN",
+   "company": "Summit Hotel Properties",
+   "sector": "Real Estate",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "KREF",
+   "company": "KKR Real Estate Finance Trust",
+   "sector": "Financials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "BLMN",
+   "company": "Bloomin' Brands",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "MYGN",
+   "company": "Myriad Genetics",
+   "sector": "Health Care",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "CARS",
+   "company": "Cars.com",
+   "sector": "Communication Services",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "ANGI",
+   "company": "ANGI",
+   "sector": "Communication Services",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "MTCH",
+   "company": "Match Group",
+   "sector": "Communication Services",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "MOH",
+   "company": "Molina Healthcare",
+   "sector": "Health Care",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "LW",
+   "company": "Lamb Weston Holdings",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "PAYC",
+   "company": "Paycom Software",
+   "sector": "Industrials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "VSEC",
+   "company": "VSE",
+   "sector": "Industrials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "AGX",
+   "company": "Argan",
+   "sector": "Industrials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "RITM",
+   "company": "Rithm Capital",
+   "sector": "Financials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "LYFT",
+   "company": "Lyft",
+   "sector": "Industrials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "LAUR",
+   "company": "Laureate Education",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "LTH",
+   "company": "Life Time Group Holdings",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "LIF",
+   "company": "Life360",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "SPHR",
+   "company": "Sphere Entertainment",
+   "sector": "Communication Services",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "GTM",
+   "company": "ZoomInfo Technologies",
+   "sector": "Communication Services",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "ASGN",
+   "company": "ASGN",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "KMPR",
+   "company": "Kemper",
+   "sector": "Financials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "MTCH",
+   "company": "Match Group",
+   "sector": "Communication Services",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "MOH",
+   "company": "Molina Healthcare",
+   "sector": "Health Care",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "LW",
+   "company": "Lamb Weston Holdings",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "PAYC",
+   "company": "Paycom Software",
+   "sector": "Industrials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "VRT",
+   "company": "Vertiv Holdings",
+   "sector": "Industrials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "LITE",
+   "company": "Lumentum Holdings",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "COHR",
+   "company": "Coherent",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "SATS",
+   "company": "EchoStar",
+   "sector": "Communication Services",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "LITE",
+   "company": "Lumentum Holdings",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "COHR",
+   "company": "Coherent",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "SATS",
+   "company": "EchoStar",
+   "sector": "Communication Services",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "GTM",
+   "company": "ZoomInfo Technologies",
+   "sector": "Communication Services",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "ASGN",
+   "company": "ASGN",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "KMPR",
+   "company": "Kemper",
+   "sector": "Financials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "SOLS",
+   "company": "Solstice Advanced Materials",
+   "sector": "Materials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "SITM",
+   "company": "SiTime",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "MOG-A",
+   "company": "Moog",
+   "sector": "Industrials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "IDCC",
+   "company": "InterDigital",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "VICR",
+   "company": "Vicor",
+   "sector": "Industrials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "CTRE",
+   "company": "CareTrust REIT",
+   "sector": "Real Estate",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "deletion",
+   "ticker": "PYPL",
+   "company": "PayPal Holdings",
+   "sector": "Financials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "deletion",
+   "ticker": "AIG",
+   "company": "American Intl Group",
+   "sector": "Financials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "deletion",
+   "ticker": "MET",
+   "company": "Metlife",
+   "sector": "Financials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "deletion",
+   "ticker": "TGT",
+   "company": "Target",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "addition",
+   "ticker": "MU",
+   "company": "Micron Technology",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "addition",
+   "ticker": "LRCX",
+   "company": "Lam Research",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "addition",
+   "ticker": "AMAT",
+   "company": "Applied Materials",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp100",
+   "action": "addition",
+   "ticker": "GEV",
+   "company": "GE Vernova",
+   "sector": "Industrials",
+   "effective_date": "2026-03-23",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "ALEX",
+   "company": "Alexander & Baldwin",
+   "sector": "Real Estate",
+   "effective_date": "2026-03-13",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "NSSC",
+   "company": "NAPCO Security Technologies",
+   "sector": "Information Technology",
+   "effective_date": "2026-03-13",
+   "announced_date": "2026-03-06",
+   "url": "https://press.spglobal.com/2026-03-06-Vertiv-Holdings,-Lumentum-Holdings,-Coherent,-and-EchoStar-Set-to-Join-S-P-500-Others-to-Join-S-P-100,-S-P-MidCap-400,-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "HI",
+   "company": "Hillenbrand",
+   "sector": "Industrials",
+   "effective_date": "2026-02-12",
+   "announced_date": "2026-02-09",
+   "url": "https://press.spglobal.com/2026-02-09-RingCentral-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "RNG",
+   "company": "RingCentral",
+   "sector": "Information Technology",
+   "effective_date": "2026-02-12",
+   "announced_date": "2026-02-09",
+   "url": "https://press.spglobal.com/2026-02-09-RingCentral-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "THS",
+   "company": "TreeHouse Foods",
+   "sector": "Consumer Staples",
+   "effective_date": "2026-02-11",
+   "announced_date": "2026-02-06",
+   "url": "https://press.spglobal.com/2026-02-06-Merchants-Bancorp-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "DVAX",
+   "company": "Dynavax Technologies",
+   "sector": "Health Care",
+   "effective_date": "2026-02-10",
+   "announced_date": "2026-02-04",
+   "url": "https://press.spglobal.com/2026-02-04-Ciena-Set-to-Join-S-P-500-Arrowhead-Pharmaceuticals-to-Join-S-P-MidCap-400-ADT-and-OneSpaWorld-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "OSW",
+   "company": "OneSpaWorld Holdings",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-02-10",
+   "announced_date": "2026-02-04",
+   "url": "https://press.spglobal.com/2026-02-04-Ciena-Set-to-Join-S-P-500-Arrowhead-Pharmaceuticals-to-Join-S-P-MidCap-400-ADT-and-OneSpaWorld-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "ARWR",
+   "company": "Arrowhead Pharmaceuticals",
+   "sector": "Health Care",
+   "effective_date": "2026-02-09",
+   "announced_date": "2026-02-04",
+   "url": "https://press.spglobal.com/2026-02-04-Ciena-Set-to-Join-S-P-500-Arrowhead-Pharmaceuticals-to-Join-S-P-MidCap-400-ADT-and-OneSpaWorld-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "ADT",
+   "company": "ADT",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-02-09",
+   "announced_date": "2026-02-04",
+   "url": "https://press.spglobal.com/2026-02-04-Ciena-Set-to-Join-S-P-500-Arrowhead-Pharmaceuticals-to-Join-S-P-MidCap-400-ADT-and-OneSpaWorld-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "DAY",
+   "company": "Dayforce",
+   "sector": "Industrials",
+   "effective_date": "2026-02-09",
+   "announced_date": "2026-02-04",
+   "url": "https://press.spglobal.com/2026-02-04-Ciena-Set-to-Join-S-P-500-Arrowhead-Pharmaceuticals-to-Join-S-P-MidCap-400-ADT-and-OneSpaWorld-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "CIEN",
+   "company": "Ciena",
+   "sector": "Information Technology",
+   "effective_date": "2026-02-09",
+   "announced_date": "2026-02-04",
+   "url": "https://press.spglobal.com/2026-02-04-Ciena-Set-to-Join-S-P-500-Arrowhead-Pharmaceuticals-to-Join-S-P-MidCap-400-ADT-and-OneSpaWorld-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "CIEN",
+   "company": "Ciena",
+   "sector": "Information Technology",
+   "effective_date": "2026-02-09",
+   "announced_date": "2026-02-04",
+   "url": "https://press.spglobal.com/2026-02-04-Ciena-Set-to-Join-S-P-500-Arrowhead-Pharmaceuticals-to-Join-S-P-MidCap-400-ADT-and-OneSpaWorld-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "ARWR",
+   "company": "Arrowhead Pharmaceuticals",
+   "sector": "Health Care",
+   "effective_date": "2026-02-09",
+   "announced_date": "2026-02-04",
+   "url": "https://press.spglobal.com/2026-02-04-Ciena-Set-to-Join-S-P-500-Arrowhead-Pharmaceuticals-to-Join-S-P-MidCap-400-ADT-and-OneSpaWorld-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "AEIS",
+   "company": "Advanced Energy Industries",
+   "sector": "Information Technology",
+   "effective_date": "2026-02-02",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "ELME",
+   "company": "Elme Communities",
+   "sector": "Real Estate",
+   "effective_date": "2026-02-02",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "APLS",
+   "company": "Apellis Pharmaceuticals",
+   "sector": "Health Care",
+   "effective_date": "2026-02-02",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "LZ",
+   "company": "LegalZoom.com",
+   "sector": "Industrials",
+   "effective_date": "2026-02-02",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "CMA",
+   "company": "Comerica",
+   "sector": "Financials",
+   "effective_date": "2026-02-02",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "CADE",
+   "company": "Cadence Bank",
+   "sector": "Financials",
+   "effective_date": "2026-02-02",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "PCH",
+   "company": "PotlatchDeltic",
+   "sector": "Real Estate",
+   "effective_date": "2026-02-02",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "BROS",
+   "company": "Dutch Bros",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-02-02",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "AEIS",
+   "company": "Advanced Energy Industries",
+   "sector": "Information Technology",
+   "effective_date": "2026-02-02",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "AHR",
+   "company": "American Healthcare REIT",
+   "sector": "Real Estate",
+   "effective_date": "2026-02-02",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "TTMI",
+   "company": "TTM Technologies",
+   "sector": "Information Technology",
+   "effective_date": "2026-01-30",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "AMRX",
+   "company": "Amneal Pharmaceuticals",
+   "sector": "Health Care",
+   "effective_date": "2026-01-30",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "CIVI",
+   "company": "Civitas Resources",
+   "sector": "Energy",
+   "effective_date": "2026-01-30",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "TTMI",
+   "company": "TTM Technologies",
+   "sector": "Information Technology",
+   "effective_date": "2026-01-30",
+   "announced_date": "2026-01-27",
+   "url": "https://press.spglobal.com/2026-01-27-TTM-Technologies,-Dutch-Bros,-Advanced-Energy-Industries,-and-American-Healthcare-REIT-Set-to-Join-S-P-MidCap-400-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "GES",
+   "company": "Guess?",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-01-26",
+   "announced_date": "2026-01-21",
+   "url": "https://press.spglobal.com/2026-01-21-Winmark-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "WINA",
+   "company": "Winmark",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-01-26",
+   "announced_date": "2026-01-21",
+   "url": "https://press.spglobal.com/2026-01-21-Winmark-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "FYBR",
+   "company": "Frontier Communications Parent",
+   "sector": "Communication Services",
+   "effective_date": "2026-01-22",
+   "announced_date": "2026-01-16",
+   "url": "https://press.spglobal.com/2026-01-16-StandardAero-Set-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "SARO",
+   "company": "StandardAero",
+   "sector": "Industrials",
+   "effective_date": "2026-01-22",
+   "announced_date": "2026-01-16",
+   "url": "https://press.spglobal.com/2026-01-16-StandardAero-Set-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "BDN",
+   "company": "Brandywine Realty Trust",
+   "sector": "Real Estate",
+   "effective_date": "2026-01-06",
+   "announced_date": "2025-12-23",
+   "url": "https://press.spglobal.com/2025-12-23-UiPath-Set-to-Join-S-P-MidCap-400-and-Versant-Media-Group-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "VSNT",
+   "company": "Versant Media Group",
+   "sector": "Communication Services",
+   "effective_date": "2026-01-06",
+   "announced_date": "2025-12-23",
+   "url": "https://press.spglobal.com/2025-12-23-UiPath-Set-to-Join-S-P-MidCap-400-and-Versant-Media-Group-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "SNV",
+   "company": "Synovus Financial",
+   "sector": "Financials",
+   "effective_date": "2026-01-02",
+   "announced_date": "2025-12-23",
+   "url": "https://press.spglobal.com/2025-12-23-UiPath-Set-to-Join-S-P-MidCap-400-and-Versant-Media-Group-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "PATH",
+   "company": "UiPath",
+   "sector": "Information Technology",
+   "effective_date": "2026-01-02",
+   "announced_date": "2025-12-23",
+   "url": "https://press.spglobal.com/2025-12-23-UiPath-Set-to-Join-S-P-MidCap-400-and-Versant-Media-Group-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SPXC",
+   "company": "SPX Technologies",
+   "sector": "Industrials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "DY",
+   "company": "Dycom Industries",
+   "sector": "Industrials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "BWA",
+   "company": "Borgwarner",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "HL",
+   "company": "Hecla Mining Co",
+   "sector": "Materials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "RC",
+   "company": "Ready Capital",
+   "sector": "Financials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SITC",
+   "company": "SITE Centers",
+   "sector": "Real Estate",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "THRY",
+   "company": "Thryv Holdings",
+   "sector": "Communication Services",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "HELE",
+   "company": "Helen of Troy",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "ASIX",
+   "company": "AdvanSix",
+   "sector": "Materials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "RGR",
+   "company": "Sturm Ruger & Co",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "MGPI",
+   "company": "MGP Ingredients",
+   "sector": "Consumer Staples",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "CEVA",
+   "company": "Ceva",
+   "sector": "Information Technology",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SCVL",
+   "company": "Shoe Carnival",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "PRIM",
+   "company": "Primoris Services",
+   "sector": "Industrials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "CWST",
+   "company": "Casella Waste Systems",
+   "sector": "Industrials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "INDV",
+   "company": "Indivior",
+   "sector": "Health Care",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "HE",
+   "company": "Hawaiian Electric Industries",
+   "sector": "Utilities",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "LKQ",
+   "company": "LKQ",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "SOLS",
+   "company": "Solstice Advanced Materials",
+   "sector": "Materials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "MHK",
+   "company": "Mohawk Industries",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "UAA",
+   "company": "Under Armour A",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "UA",
+   "company": "Under Armour C",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "POWI",
+   "company": "Power Integrations",
+   "sector": "Information Technology",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "PRGO",
+   "company": "Perrigo Company",
+   "sector": "Health Care",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "IRDM",
+   "company": "Iridium Communications",
+   "sector": "Communication Services",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "VAC",
+   "company": "Marriott Vacations Worldwide",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "NSP",
+   "company": "Insperity",
+   "sector": "Industrials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "LKQ",
+   "company": "LKQ",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "SOLS",
+   "company": "Solstice Advanced Materials",
+   "sector": "Materials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "MHK",
+   "company": "Mohawk Industries",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "CRH",
+   "company": "CRH",
+   "sector": "Materials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "CVNA",
+   "company": "Carvana",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "FIX",
+   "company": "Comfort Systems USA",
+   "sector": "Industrials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "FIX",
+   "company": "Comfort Systems USA",
+   "sector": "Industrials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "UAA",
+   "company": "Under Armour A",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "UA",
+   "company": "Under Armour C",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "POWI",
+   "company": "Power Integrations",
+   "sector": "Information Technology",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "PRGO",
+   "company": "Perrigo Company",
+   "sector": "Health Care",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "IRDM",
+   "company": "Iridium Communications",
+   "sector": "Communication Services",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "VAC",
+   "company": "Marriott Vacations Worldwide",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "NSP",
+   "company": "Insperity",
+   "sector": "Industrials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "ULS",
+   "company": "UL Solutions",
+   "sector": "Industrials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "PINS",
+   "company": "Pinterest",
+   "sector": "Communication Services",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "BAH",
+   "company": "Booz Allen Hamilton Holding",
+   "sector": "Industrials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "SPXC",
+   "company": "SPX Technologies",
+   "sector": "Industrials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "DY",
+   "company": "Dycom Industries",
+   "sector": "Industrials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "BWA",
+   "company": "Borgwarner",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "HL",
+   "company": "Hecla Mining Co",
+   "sector": "Materials",
+   "effective_date": "2025-12-22",
+   "announced_date": "2025-12-05",
+   "url": "https://press.spglobal.com/2025-12-05-CRH,-Carvana-and-Comfort-Systems-USA-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "ALE",
+   "company": "Allete",
+   "sector": "Utilities",
+   "effective_date": "2025-12-17",
+   "announced_date": "2025-12-12",
+   "url": "https://press.spglobal.com/2025-12-12-Corebridge-Financial-Set-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "CRBG",
+   "company": "Corebridge Financial",
+   "sector": "Financials",
+   "effective_date": "2025-12-17",
+   "announced_date": "2025-12-12",
+   "url": "https://press.spglobal.com/2025-12-12-Corebridge-Financial-Set-to-Join-S-P-MidCap-400"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "VTLE",
+   "company": "Vital Energy",
+   "sector": "Energy",
+   "effective_date": "2025-12-15",
+   "announced_date": "2025-12-08",
+   "url": "https://press.spglobal.com/2025-12-08-Ares-Management-Set-to-Join-S-P-500-Sezzle-and-Vital-Farms-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "SEZL",
+   "company": "Sezzle",
+   "sector": "Financials",
+   "effective_date": "2025-12-15",
+   "announced_date": "2025-12-08",
+   "url": "https://press.spglobal.com/2025-12-08-Ares-Management-Set-to-Join-S-P-500-Sezzle-and-Vital-Farms-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "HSII",
+   "company": "Heidrick & Struggles Intl",
+   "sector": "Industrials",
+   "effective_date": "2025-12-11",
+   "announced_date": "2025-12-08",
+   "url": "https://press.spglobal.com/2025-12-08-Ares-Management-Set-to-Join-S-P-500-Sezzle-and-Vital-Farms-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "VITL",
+   "company": "Vital Farms",
+   "sector": "Consumer Staples",
+   "effective_date": "2025-12-11",
+   "announced_date": "2025-12-08",
+   "url": "https://press.spglobal.com/2025-12-08-Ares-Management-Set-to-Join-S-P-500-Sezzle-and-Vital-Farms-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "K",
+   "company": "Kellanova",
+   "sector": "Consumer Staples",
+   "effective_date": "2025-12-11",
+   "announced_date": "2025-12-08",
+   "url": "https://press.spglobal.com/2025-12-08-Ares-Management-Set-to-Join-S-P-500-Sezzle-and-Vital-Farms-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "ARES",
+   "company": "Ares Management",
+   "sector": "Financials",
+   "effective_date": "2025-12-11",
+   "announced_date": "2025-12-08",
+   "url": "https://press.spglobal.com/2025-12-08-Ares-Management-Set-to-Join-S-P-500-Sezzle-and-Vital-Farms-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "HBI",
+   "company": "Hanesbrands",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-12-02",
+   "announced_date": "2025-11-24",
+   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "FIBK",
+   "company": "First Interstate BancSystem",
+   "sector": "Financials",
+   "effective_date": "2025-12-02",
+   "announced_date": "2025-11-24",
+   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "SNDK",
+   "company": "Sandisk",
+   "sector": "Information Technology",
+   "effective_date": "2025-11-28",
+   "announced_date": "2025-11-24",
+   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "PINC",
+   "company": "Premier",
+   "sector": "Health Care",
+   "effective_date": "2025-11-28",
+   "announced_date": "2025-11-24",
+   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "UPWK",
+   "company": "Upwork",
+   "sector": "Industrials",
+   "effective_date": "2025-11-28",
+   "announced_date": "2025-11-24",
+   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "PTCT",
+   "company": "PTC Therapeutics",
+   "sector": "Health Care",
+   "effective_date": "2025-11-28",
+   "announced_date": "2025-11-24",
+   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "IPG",
+   "company": "Interpublic Group",
+   "sector": "Communication Services",
+   "effective_date": "2025-11-28",
+   "announced_date": "2025-11-24",
+   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "SNDK",
+   "company": "Sandisk",
+   "sector": "Information Technology",
+   "effective_date": "2025-11-28",
+   "announced_date": "2025-11-24",
+   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "STRL",
+   "company": "Sterling Infrastructure",
+   "sector": "Industrials",
+   "effective_date": "2025-11-13",
+   "announced_date": "2025-11-06",
+   "url": "https://press.spglobal.com/2025-11-06-Sterling-Infrastructure-Set-to-Join-S-P-MidCap-400-and-Red-Rock-Resorts-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "RRR",
+   "company": "Red Rock Resorts",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-11-13",
+   "announced_date": "2025-11-06",
+   "url": "https://press.spglobal.com/2025-11-06-Sterling-Infrastructure-Set-to-Join-S-P-MidCap-400-and-Red-Rock-Resorts-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "LNW",
+   "company": "Light & Wonder",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-11-13",
+   "announced_date": "2025-11-06",
+   "url": "https://press.spglobal.com/2025-11-06-Sterling-Infrastructure-Set-to-Join-S-P-MidCap-400-and-Red-Rock-Resorts-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "STRL",
+   "company": "Sterling Infrastructure",
+   "sector": "Industrials",
+   "effective_date": "2025-11-13",
+   "announced_date": "2025-11-06",
+   "url": "https://press.spglobal.com/2025-11-06-Sterling-Infrastructure-Set-to-Join-S-P-MidCap-400-and-Red-Rock-Resorts-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "CAL",
+   "company": "Caleres Inc",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-11-04",
+   "announced_date": "2025-10-27",
+   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "EMN",
+   "company": "Eastman Chemical Co",
+   "sector": "Materials",
+   "effective_date": "2025-11-04",
+   "announced_date": "2025-10-27",
+   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "EMN",
+   "company": "Eastman Chemical Co",
+   "sector": "Materials",
+   "effective_date": "2025-11-04",
+   "announced_date": "2025-10-27",
+   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "Q",
+   "company": "Qnity Electronics",
+   "sector": "Information Technology",
+   "effective_date": "2025-11-03",
+   "announced_date": "2025-10-27",
+   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "USNA",
+   "company": "USANA Health Sciences",
+   "sector": "Consumer Staples",
+   "effective_date": "2025-10-31",
+   "announced_date": "2025-10-27",
+   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "KMX",
+   "company": "CarMax",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-10-31",
+   "announced_date": "2025-10-27",
+   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "KMX",
+   "company": "CarMax",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2025-10-31",
+   "announced_date": "2025-10-27",
+   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "SOLS",
+   "company": "Solstice Advance Materials",
+   "sector": "Materials",
+   "effective_date": "2025-10-30",
+   "announced_date": "2025-10-27",
+   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
+  }
+ ],
+ "thresholds": {
+  "sp500_min": 22700000000.0,
+  "sp400_min": 8000000000.0,
+  "sp400_max": 22700000000.0,
+  "sp600_min": 1200000000.0,
+  "sp600_max": 8000000000.0,
+  "effective_date": "2025-07-01",
+  "source_url": "https://press.spglobal.com/2025-07-01-S-P-Dow-Jones-Indices-Announces-Update-to-S-P-Composite-1500-Market-Cap-Guidelines",
+  "source": "S&P-Pressemeldung"
+ }
+}

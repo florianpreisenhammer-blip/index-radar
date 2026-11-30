@@ -5,6 +5,9 @@
   python3 -m index_radar --json          nur neu berechnen und Snapshot schreiben
   python3 -m index_radar --fresh         Fundamentaldaten-Cache ignorieren
   python3 -m index_radar --top 15        Top-Kandidaten im Terminal ausgeben
+  python3 -m index_radar --save-press-seed
+                                         S&P-Pressemeldungen nach data/sp_press_seed.json
+                                         sichern (Rueckfall fuer den CI-Lauf)
 """
 from __future__ import annotations
 
@@ -33,6 +36,20 @@ def print_top(snapshot: dict, n: int) -> None:
                   f"{c['market_cap'] / 1e9:8.1f} Mrd. $  {origin}")
 
 
+def save_press_seed() -> int:
+    from .sources import announcements, press_cache, thresholds
+    changes = announcements.fetch_changes()
+    if not changes:
+        print("S&P-Pressemeldungen nicht abrufbar - Seed bleibt unveraendert.", file=sys.stderr)
+        return 1
+    th = thresholds.fetch(use_cache=False)
+    path = press_cache.save_seed(press_cache.make_bundle(changes, th))
+    print(f"{len(changes)} Indexaenderungen gesichert"
+          f"{'' if th else ' (ohne Groessengrenzen)'}: {path}")
+    print("Jetzt committen und pushen, damit der CI-Lauf den Seed findet.")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="index_radar",
                                 description="Prognose-Dashboard fuer S&P-Indexaufnahmen")
@@ -46,12 +63,17 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--force", action="store_true",
                    help="Export auch bauen, wenn die Plausibilitaetspruefung anschlaegt")
     p.add_argument("--horizon", type=int, default=HORIZON_DAYS, help="Prognosehorizont in Tagen")
+    p.add_argument("--save-press-seed", action="store_true",
+                   help="S&P-Pressemeldungen abrufen und als Repository-Seed speichern")
     p.add_argument("-v", "--verbose", action="store_true")
     args = p.parse_args(argv)
 
     setup_logging(args.verbose)
     if args.fresh:
         cache.clear()
+
+    if args.save_press_seed:
+        return save_press_seed()
 
     if args.export:
         snap = pipeline.run(horizon_days=args.horizon, fresh=args.fresh)

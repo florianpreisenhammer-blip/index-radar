@@ -48,6 +48,16 @@ MAX_MISS_RATIO = {"sp500": 0.3, "sp100": 0.3, "sp400": 0.3, "sp600": 0.5}
 # aus einem Pool von ueber 3.000 Titeln sind kaum trennscharf vorhersagbar.
 EXPECTED_TOP25_HIT_RATE = {"sp500": 0.5, "sp100": 0.5, "sp400": 0.25, "sp600": 0.10}
 
+# S&P-Pressemeldungen aus dem Zwischenspeicher (sources/press_cache.py): eine
+# Woche alt ist vertretbar - die bekannten Ankuendigungen bleiben gueltig, es
+# fehlen nur neue. Danach waere die Seite still veraltet, also lieber Stopp.
+MAX_PRESS_CACHE_DAYS = 7
+
+# Indizes, deren Herkunftsstatistik aus den Pressemeldungen kommt. Ist sie leer,
+# faellt der Faktor "Herkunftsindex" fuer alle Kandidaten auf denselben Wert
+# und das Ranking kippt - genau das passierte ab dem 28.11.2026 unbemerkt.
+FEEDER_REQUIRED = ("sp500", "sp400", "sp600")
+
 
 @dataclass
 class Report:
@@ -126,6 +136,30 @@ def check(snapshot: dict) -> Report:
         if abs(hi6 - lo4) > 1e6 or abs(hi4 - lo5) > 1e6:
             problems.append("Groessenbaender grenzen nicht aneinander - "
                             "vermutlich falsch gelesen")
+
+    press = snapshot.get("sp_press")
+    if press is not None:
+        status = press.get("status")
+        if status == "missing":
+            problems.append("S&P-Pressemeldungen nicht abrufbar und kein Zwischenspeicher - "
+                            "angekuendigte Aufnahmen und Herkunftsstatistik fehlen")
+        elif status == "cache":
+            age = press.get("age_days") or 0
+            msg = (f"S&P-Pressemeldungen aus Zwischenspeicher ({press.get('origin')}, "
+                   f"{age:.1f} Tage alt) - press.spglobal.com war nicht erreichbar")
+            if age > MAX_PRESS_CACHE_DAYS:
+                problems.append(msg + f"; aelter als {MAX_PRESS_CACHE_DAYS} Tage, "
+                                "neue Ankuendigungen koennten fehlen. Abhilfe: "
+                                "python -m index_radar --save-press-seed lokal ausfuehren "
+                                "und data/sp_press_seed.json committen")
+            else:
+                report.warnings.append(msg)
+
+    for key in FEEDER_REQUIRED:
+        idx = indices.get(key)
+        if idx is not None and not (idx.get("calibration") or {}).get("feeder_counts"):
+            problems.append(f"{INDEX_SPECS[key].label}: Herkunftsstatistik leer - "
+                            f"S&P-Pressemeldungen fehlen, Ranking waere verzerrt")
 
     if not snapshot.get("generated_at"):
         problems.append("Zeitstempel fehlt")

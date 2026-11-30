@@ -19,7 +19,7 @@ from .config import (DEPTH_PER_INDEX, FUNDAMENTALS_TTL_SECONDS, HORIZON_DAYS, IN
                      SP500_MIN_CAP, SP600_MAX_CAP, SP600_MIN_CAP, THRESHOLDS_ASOF,
                      UNIVERSE_MIN_CAP)
 from .scoring import score_index
-from .sources import announcements, constituents, history, market, thresholds
+from .sources import announcements, constituents, history, market, press_cache, thresholds
 from .util import log, now_iso
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
@@ -122,6 +122,10 @@ def run(horizon_days: int = HORIZON_DAYS, progress=None, fresh: bool = False) ->
     # Zuerst die Groessengrenzen: sie bestimmen, wer ueberhaupt Kandidat ist.
     th = step("Groessengrenzen (S&P-Meldung)",
               lambda: thresholds.fetch(use_cache=not fresh))
+    changes = step("S&P-Pressemeldungen", lambda: announcements.fetch_changes())
+    # Faellt press.spglobal.com aus (z. B. 403 fuer Rechenzentrums-IPs), greift
+    # das zuletzt erfolgreich abgerufene Paket - siehe sources/press_cache.py.
+    changes, th, press_status, press_bundle = press_cache.resolve(changes, th)
     if th is not None:
         cfg.apply_thresholds(th)
     else:
@@ -129,7 +133,6 @@ def run(horizon_days: int = HORIZON_DAYS, progress=None, fresh: bool = False) ->
                     "Rueckfallwerte (Stand %s)", cfg.THRESHOLDS_ASOF)
 
     members = step("Indexmitglieder (Wikipedia)", constituents.fetch_all_members)
-    changes = step("S&P-Pressemeldungen", lambda: announcements.fetch_changes())
     hist = step("Aenderungshistorie", history.fetch_all_history)
     universe_source = {"value": ""}
 
@@ -235,6 +238,8 @@ def run(horizon_days: int = HORIZON_DAYS, progress=None, fresh: bool = False) ->
             "sp600_max": cfg.SP600_MAX_CAP, "min_iwf": MIN_IWF,
             "min_liquidity": MIN_LIQUIDITY_RATIO, "min_seasoning_days": MIN_SEASONING_DAYS,
         },
+        "sp_press": press_status,
+        "sp_press_cache": press_bundle,
         "pending_changes": [c.to_dict() for c in pending],
         "recent_changes": [c.to_dict() for c in changes
                            if c.effective_date < date.today().isoformat()][:60],

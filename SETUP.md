@@ -101,6 +101,24 @@ GitHub-Actions-Laeufer sind genau das. Dagegen sind drei Stufen eingebaut:
    ab - **deployed wird dann nichts**. Die alte Seite bleibt online, mit ihrem
    sichtbaren (dann aelteren) Datenstand.
 
+### S&P sperrt den CI-Laeufer (403)
+
+Seit dem 28.11.2026 antwortet `press.spglobal.com` den GitHub-Laeufern mit
+403, vom eigenen Rechner aus funktioniert es weiter. Ohne diese Meldungen
+fehlen die angekuendigten Aufnahmen und die Herkunftsstatistik, und das
+Ranking kippt. Deshalb greift dann ein Zwischenspeicher
+(`index_radar/sources/press_cache.py`): der zuletzt veroeffentlichte Snapshot
+oder `data/sp_press_seed.json` im Repository. Die Seite zeigt im Fuss an,
+wenn sie mit dem Zwischenspeicher gerechnet wurde.
+
+Ist der Zwischenspeicher aelter als 7 Tage, stoppt die Plausibilitaetspruefung
+den Deploy. Dann auf dem eigenen Rechner auffrischen:
+
+```bash
+python3 -m index_radar --save-press-seed
+git add data/sp_press_seed.json && git commit -m "S&P-Seed auffrischen" && git push
+```
+
 GitHub schickt dir bei fehlgeschlagenen Laeufen automatisch eine E-Mail. Der
 gebaute Export haengt als Artefakt am Lauf, auch wenn das Deployen scheitert.
 
