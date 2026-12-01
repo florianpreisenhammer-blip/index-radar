@@ -111,8 +111,15 @@ Ranking kippt. Deshalb greift dann ein Zwischenspeicher
 oder `data/sp_press_seed.json` im Repository. Die Seite zeigt im Fuss an,
 wenn sie mit dem Zwischenspeicher gerechnet wurde.
 
-Ist der Zwischenspeicher aelter als 7 Tage, stoppt die Plausibilitaetspruefung
-den Deploy. Dann auf dem eigenen Rechner auffrischen. Die Befehle muessen im
+Den Seed frischt ein launchd-Job auf dem Mac auf, zweimal taeglich um 12:00
+und 23:45 Uhr (`scripts/refresh_press_seed.sh`, `scripts/com.indexradar.pressseed.plist`).
+Er pusht nur, wenn S&P etwas Neues gemeldet hat (dann stoesst er auch den
+Dashboard-Workflow sofort an) oder wenn der Seed aelter als 3 Tage ist.
+Log: `scripts/launchd_logs/pressseed.log`. Einrichten und Abschalten: siehe
+Kommentar in der plist.
+
+Ist der Zwischenspeicher trotzdem aelter als 7 Tage (Mac laenger aus), stoppt
+die Plausibilitaetspruefung den Deploy. Dann von Hand auffrischen. Die Befehle muessen im
 Projektordner laufen, nicht im uebergeordneten `Trends`-Ordner, sonst findet
 Python das Paket nicht:
 

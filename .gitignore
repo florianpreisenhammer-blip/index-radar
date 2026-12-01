@@ -7,3 +7,4 @@ dist.zip
 .vercel/
 .vercel
 .env*
+scripts/launchd_logs/

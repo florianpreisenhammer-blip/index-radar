@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Index-Radar: S&P-Seed taeglich vom Mac aus auffrischen.
+
+  press.spglobal.com sperrt GitHub Actions und Hetzner (403), der private
+  Anschluss kommt durch. Laeuft zweimal taeglich:
+    12:00  faengt Meldungen des Vorabends ab, falls der Mac nachts aus war
+    23:45  kurz nach den S&P-Ankuendigungen (meist ~17:15 New York = 23:15 MEZ)
+  Verschlaeft der Mac einen Termin, holt launchd ihn beim Aufwachen nach;
+  bei ausgeschaltetem Mac entfaellt er.
+
+  Details: scripts/refresh_press_seed.sh
+
+  Install:
+    cp scripts/com.indexradar.pressseed.plist ~/Library/LaunchAgents/
+    launchctl load ~/Library/LaunchAgents/com.indexradar.pressseed.plist
+  Sofort testen:
+    launchctl start com.indexradar.pressseed
+  Log:
+    scripts/launchd_logs/pressseed.log
+  Abschalten:
+    launchctl unload ~/Library/LaunchAgents/com.indexradar.pressseed.plist
+-->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.indexradar.pressseed</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/florianpreisenhammer/Trends/index_radar/scripts/refresh_press_seed.sh</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/florianpreisenhammer/Trends/index_radar</string>
+
+    <key>StartCalendarInterval</key>
+    <array>
+        <dict>
+            <key>Hour</key>
+            <integer>12</integer>
+            <key>Minute</key>
+            <integer>0</integer>
+        </dict>
+        <dict>
+            <key>Hour</key>
+            <integer>23</integer>
+            <key>Minute</key>
+            <integer>45</integer>
+        </dict>
+    </array>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/florianpreisenhammer/Trends/index_radar/scripts/launchd_logs/pressseed.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/florianpreisenhammer/Trends/index_radar/scripts/launchd_logs/pressseed.log</string>
+</dict>
+</plist>
