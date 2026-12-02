@@ -1,6 +1,26 @@
 {
- "fetched_at": "2026-12-01T20:30:48+00:00",
+ "fetched_at": "2026-12-02T11:00:09+00:00",
  "changes": [
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "TECH",
+   "company": "Bio-Techne",
+   "sector": "Health Care",
+   "effective_date": "2026-12-04",
+   "announced_date": "2026-12-01",
+   "url": "https://press.spglobal.com/2026-12-01-Rocket-Companies-Set-to-Join-S-P-500"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "RKT",
+   "company": "Rocket Companies",
+   "sector": "Financials",
+   "effective_date": "2026-12-04",
+   "announced_date": "2026-12-01",
+   "url": "https://press.spglobal.com/2026-12-01-Rocket-Companies-Set-to-Join-S-P-500"
+  },
   {
    "index": "sp600",
    "action": "deletion",
@@ -3950,86 +3970,6 @@
    "effective_date": "2025-11-13",
    "announced_date": "2025-11-06",
    "url": "https://press.spglobal.com/2025-11-06-Sterling-Infrastructure-Set-to-Join-S-P-MidCap-400-and-Red-Rock-Resorts-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp600",
-   "action": "deletion",
-   "ticker": "CAL",
-   "company": "Caleres Inc",
-   "sector": "Consumer Discretionary",
-   "effective_date": "2025-11-04",
-   "announced_date": "2025-10-27",
-   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp600",
-   "action": "addition",
-   "ticker": "EMN",
-   "company": "Eastman Chemical Co",
-   "sector": "Materials",
-   "effective_date": "2025-11-04",
-   "announced_date": "2025-10-27",
-   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp500",
-   "action": "deletion",
-   "ticker": "EMN",
-   "company": "Eastman Chemical Co",
-   "sector": "Materials",
-   "effective_date": "2025-11-04",
-   "announced_date": "2025-10-27",
-   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp500",
-   "action": "addition",
-   "ticker": "Q",
-   "company": "Qnity Electronics",
-   "sector": "Information Technology",
-   "effective_date": "2025-11-03",
-   "announced_date": "2025-10-27",
-   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp600",
-   "action": "deletion",
-   "ticker": "USNA",
-   "company": "USANA Health Sciences",
-   "sector": "Consumer Staples",
-   "effective_date": "2025-10-31",
-   "announced_date": "2025-10-27",
-   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp600",
-   "action": "addition",
-   "ticker": "KMX",
-   "company": "CarMax",
-   "sector": "Consumer Discretionary",
-   "effective_date": "2025-10-31",
-   "announced_date": "2025-10-27",
-   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp500",
-   "action": "deletion",
-   "ticker": "KMX",
-   "company": "CarMax",
-   "sector": "Consumer Discretionary",
-   "effective_date": "2025-10-31",
-   "announced_date": "2025-10-27",
-   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp500",
-   "action": "addition",
-   "ticker": "SOLS",
-   "company": "Solstice Advance Materials",
-   "sector": "Materials",
-   "effective_date": "2025-10-30",
-   "announced_date": "2025-10-27",
-   "url": "https://press.spglobal.com/2025-10-27-Solstice-Advance-Materials-and-Qnity-Electronics-Set-to-Join-S-P-500-Others-to-Join-S-P-SmallCap-600"
   }
  ],
  "thresholds": {
