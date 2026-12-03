@@ -38,8 +38,15 @@ if ! git diff --quiet -- "$SEED" || ! git diff --cached --quiet; then
   log "Seed-Datei oder Index hat lokale Aenderungen - uebersprungen."
   exit 0
 fi
-if ! git pull --ff-only --quiet origin main; then
-  log "main laesst sich nicht per Fast-Forward aktualisieren - uebersprungen."
+# Abruf und Zusammenfuehren getrennt, damit das Log den Grund richtig nennt:
+# ein Netzwerkfehler ist etwas anderes als ein auseinandergelaufenes main.
+if ! git fetch --quiet origin main; then
+  log "GitHub nicht erreichbar (Netzwerk) - uebersprungen, naechster Lauf versucht es erneut."
+  exit 1
+fi
+if ! git merge --ff-only --quiet origin/main; then
+  log "main laesst sich nicht per Fast-Forward auf origin/main bringen (lokale Commits" \
+      "oder kollidierende Aenderungen) - uebersprungen."
   exit 1
 fi
 
