@@ -133,6 +133,7 @@ def run(horizon_days: int = HORIZON_DAYS, progress=None, fresh: bool = False) ->
                     "Rueckfallwerte (Stand %s)", cfg.THRESHOLDS_ASOF)
 
     members = step("Indexmitglieder (Wikipedia)", constituents.fetch_all_members)
+    member_overlay = constituents.apply_effective_changes(members, changes)
     hist = step("Aenderungshistorie", history.fetch_all_history)
     universe_source = {"value": ""}
 
@@ -238,6 +239,7 @@ def run(horizon_days: int = HORIZON_DAYS, progress=None, fresh: bool = False) ->
             "sp600_max": cfg.SP600_MAX_CAP, "min_iwf": MIN_IWF,
             "min_liquidity": MIN_LIQUIDITY_RATIO, "min_seasoning_days": MIN_SEASONING_DAYS,
         },
+        "member_overlay": member_overlay,
         "sp_press": press_status,
         "sp_press_cache": press_bundle,
         "pending_changes": [c.to_dict() for c in pending],

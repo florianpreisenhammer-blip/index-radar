@@ -88,3 +88,45 @@ def fetch_all_members() -> Membership:
     for key in INDEX_SPECS:
         out[key] = fetch_index_members(key)
     return Membership(members=out, fetched_at=now_iso())
+
+
+# Wikipedia traegt Indexaenderungen oft erst Tage nach dem Stichtag nach. In
+# dieser Luecke ist eine Aufnahme weder "angekuendigt" (Stichtag vorbei) noch
+# in der Mitgliederliste - SharkNinja stand am 3.12.2026 deshalb als Kandidat
+# auf Platz 1, obwohl es seit dem 2.12. im S&P 500 war. Die S&P-Meldungen der
+# letzten Wochen werden darum auf die Wikipedia-Listen angewendet.
+EFFECTIVE_OVERLAY_DAYS = 45
+
+
+def apply_effective_changes(membership: Membership, changes, today=None,
+                            window_days: int = EFFECTIVE_OVERLAY_DAYS) -> list[dict]:
+    """Bereits wirksame S&P-Aenderungen nachtragen, die Wikipedia noch fehlen.
+
+    Idempotent: hat Wikipedia die Aenderung schon, passiert nichts. Rueckgabe
+    sind die tatsaechlich nachgetragenen Aenderungen.
+    """
+    from datetime import date, timedelta
+    today = today or date.today()
+    lo = (today - timedelta(days=window_days)).isoformat()
+    hi = today.isoformat()
+    applied: list[dict] = []
+    for c in sorted(changes, key=lambda c: c.effective_date):
+        if not (lo <= c.effective_date <= hi) or c.index not in membership.members:
+            continue
+        info = membership.members[c.index]
+        tickers = info["tickers"]
+        if c.action == "addition" and c.ticker not in tickers:
+            tickers.add(c.ticker)
+            info.setdefault("names", {})[c.ticker] = c.company
+            info.setdefault("sectors", {})[c.ticker] = c.sector
+        elif c.action == "deletion" and c.ticker in tickers:
+            tickers.discard(c.ticker)
+        else:
+            continue
+        info["count"] = len(tickers)
+        applied.append({"index": c.index, "action": c.action, "ticker": c.ticker,
+                        "effective_date": c.effective_date})
+    for a in applied:
+        log.info("Mitglieder nachgetragen (Wikipedia noch nicht aktuell): %s %s %s ab %s",
+                 a["index"], a["action"], a["ticker"], a["effective_date"])
+    return applied
