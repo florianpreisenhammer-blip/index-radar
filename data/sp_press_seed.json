@@ -1,6 +1,246 @@
 {
- "fetched_at": "2026-12-02T11:00:09+00:00",
+ "fetched_at": "2026-12-06T23:00:42+00:00",
  "changes": [
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "QDEL",
+   "company": "QuidelOrtho",
+   "sector": "Health Care",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "LTH",
+   "company": "Life Time Group Holdings",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "TGTX",
+   "company": "TG Therapeutics",
+   "sector": "Health Care",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "KOP",
+   "company": "Koppers Holdings",
+   "sector": "Materials",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "NAVI",
+   "company": "Navient Holdings",
+   "sector": "Financials",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "FMC",
+   "company": "FMC",
+   "sector": "Materials",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "ADAM",
+   "company": "Adamas Trust",
+   "sector": "Financials",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "AGNT",
+   "company": "AGNT",
+   "sector": "Real Estate",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "ARE",
+   "company": "Alexandria Real Estate Equities",
+   "sector": "Real Estate",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "MOS",
+   "company": "Mosaic",
+   "sector": "Materials",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "WHR",
+   "company": "Whirlpool",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "COLD",
+   "company": "Americold Realty Trust",
+   "sector": "Real Estate",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "GTX",
+   "company": "Garrett Motion",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "MGNI",
+   "company": "Magnite",
+   "sector": "Communication Services",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "CDNA",
+   "company": "CareDx",
+   "sector": "Health Care",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "FIGR",
+   "company": "Figure Technology Solutions",
+   "sector": "Financials",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "ARE",
+   "company": "Alexandria Real Estate Equities",
+   "sector": "Real Estate",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "deletion",
+   "ticker": "MOS",
+   "company": "Mosaic",
+   "sector": "Materials",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "LNG",
+   "company": "Cheniere Energy",
+   "sector": "Energy",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp500",
+   "action": "addition",
+   "ticker": "ROIV",
+   "company": "Roivant Sciences",
+   "sector": "Health Care",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "ROIV",
+   "company": "Roivant Sciences",
+   "sector": "Health Care",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "WHR",
+   "company": "Whirlpool",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "LTH",
+   "company": "Life Time Group Holdings",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "TGTX",
+   "company": "TG Therapeutics",
+   "sector": "Health Care",
+   "effective_date": "2026-12-21",
+   "announced_date": "2026-12-04",
+   "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+  },
   {
    "index": "sp500",
    "action": "deletion",
