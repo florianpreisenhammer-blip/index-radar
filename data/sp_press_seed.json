@@ -1,6 +1,66 @@
 {
- "fetched_at": "2026-12-15T11:12:58+00:00",
+ "fetched_at": "2026-12-17T11:06:23+00:00",
  "changes": [
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "MKTX",
+   "company": "MarketAxess Holdings",
+   "sector": "Financials",
+   "effective_date": "2026-12-22",
+   "announced_date": "2026-12-16",
+   "url": "https://press.spglobal.com/2026-12-16-SS-C-Technologies-Holdings-Set-to-Join-S-P-MidCap-400-KBR-and-Miami-International-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "IRDM",
+   "company": "Iridium Communications",
+   "sector": "Communication Services",
+   "effective_date": "2026-12-22",
+   "announced_date": "2026-12-16",
+   "url": "https://press.spglobal.com/2026-12-16-SS-C-Technologies-Holdings-Set-to-Join-S-P-MidCap-400-KBR-and-Miami-International-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "KBR",
+   "company": "KBR",
+   "sector": "Industrials",
+   "effective_date": "2026-12-22",
+   "announced_date": "2026-12-16",
+   "url": "https://press.spglobal.com/2026-12-16-SS-C-Technologies-Holdings-Set-to-Join-S-P-MidCap-400-KBR-and-Miami-International-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "MIAX",
+   "company": "Miami International Holdings",
+   "sector": "Financials",
+   "effective_date": "2026-12-22",
+   "announced_date": "2026-12-16",
+   "url": "https://press.spglobal.com/2026-12-16-SS-C-Technologies-Holdings-Set-to-Join-S-P-MidCap-400-KBR-and-Miami-International-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "deletion",
+   "ticker": "KBR",
+   "company": "KBR",
+   "sector": "Industrials",
+   "effective_date": "2026-12-22",
+   "announced_date": "2026-12-16",
+   "url": "https://press.spglobal.com/2026-12-16-SS-C-Technologies-Holdings-Set-to-Join-S-P-MidCap-400-KBR-and-Miami-International-Holdings-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp400",
+   "action": "addition",
+   "ticker": "SSNC",
+   "company": "SS&C Technologies Holdings",
+   "sector": "Industrials",
+   "effective_date": "2026-12-22",
+   "announced_date": "2026-12-16",
+   "url": "https://press.spglobal.com/2026-12-16-SS-C-Technologies-Holdings-Set-to-Join-S-P-MidCap-400-KBR-and-Miami-International-Holdings-to-Join-S-P-SmallCap-600"
+  },
   {
    "index": "sp600",
    "action": "deletion",
