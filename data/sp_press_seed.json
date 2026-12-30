@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T22:45:09+00:00",
+ "fetched_at": "2026-12-30T11:10:19+00:00",
  "changes": [
   {
    "index": "sp600",
@@ -4170,86 +4170,6 @@
    "effective_date": "2025-12-11",
    "announced_date": "2025-12-08",
    "url": "https://press.spglobal.com/2025-12-08-Ares-Management-Set-to-Join-S-P-500-Sezzle-and-Vital-Farms-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp600",
-   "action": "deletion",
-   "ticker": "HBI",
-   "company": "Hanesbrands",
-   "sector": "Consumer Discretionary",
-   "effective_date": "2025-12-02",
-   "announced_date": "2025-11-24",
-   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp600",
-   "action": "addition",
-   "ticker": "FIBK",
-   "company": "First Interstate BancSystem",
-   "sector": "Financials",
-   "effective_date": "2025-12-02",
-   "announced_date": "2025-11-24",
-   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp600",
-   "action": "deletion",
-   "ticker": "SNDK",
-   "company": "Sandisk",
-   "sector": "Information Technology",
-   "effective_date": "2025-11-28",
-   "announced_date": "2025-11-24",
-   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp600",
-   "action": "deletion",
-   "ticker": "PINC",
-   "company": "Premier",
-   "sector": "Health Care",
-   "effective_date": "2025-11-28",
-   "announced_date": "2025-11-24",
-   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp600",
-   "action": "addition",
-   "ticker": "UPWK",
-   "company": "Upwork",
-   "sector": "Industrials",
-   "effective_date": "2025-11-28",
-   "announced_date": "2025-11-24",
-   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp600",
-   "action": "addition",
-   "ticker": "PTCT",
-   "company": "PTC Therapeutics",
-   "sector": "Health Care",
-   "effective_date": "2025-11-28",
-   "announced_date": "2025-11-24",
-   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp500",
-   "action": "deletion",
-   "ticker": "IPG",
-   "company": "Interpublic Group",
-   "sector": "Communication Services",
-   "effective_date": "2025-11-28",
-   "announced_date": "2025-11-24",
-   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
-  },
-  {
-   "index": "sp500",
-   "action": "addition",
-   "ticker": "SNDK",
-   "company": "Sandisk",
-   "sector": "Information Technology",
-   "effective_date": "2025-11-28",
-   "announced_date": "2025-11-24",
-   "url": "https://press.spglobal.com/2025-11-24-Sandisk-Set-to-Join-S-P-500-Upwork,-First-Interstate-BancSystem,-PTC-Therapeutics-to-Join-S-P-SmallCap-600"
   }
  ],
  "thresholds": {
