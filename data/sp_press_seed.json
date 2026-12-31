@@ -1,6 +1,46 @@
 {
- "fetched_at": "2026-12-30T11:10:19+00:00",
+ "fetched_at": "2026-12-31T11:00:06+00:00",
  "changes": [
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "PZZA",
+   "company": "Papa John's International",
+   "sector": "Consumer Discretionary",
+   "effective_date": "2027-01-05",
+   "announced_date": "2026-12-30",
+   "url": "https://press.spglobal.com/2026-12-30-Trinzic-and-Caris-Life-Sciences-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "deletion",
+   "ticker": "NATL",
+   "company": "NCR Atleos",
+   "sector": "Financials",
+   "effective_date": "2027-01-05",
+   "announced_date": "2026-12-30",
+   "url": "https://press.spglobal.com/2026-12-30-Trinzic-and-Caris-Life-Sciences-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "CAI",
+   "company": "Caris Life Sciences",
+   "sector": "Health Care",
+   "effective_date": "2027-01-05",
+   "announced_date": "2026-12-30",
+   "url": "https://press.spglobal.com/2026-12-30-Trinzic-and-Caris-Life-Sciences-Set-to-Join-S-P-SmallCap-600"
+  },
+  {
+   "index": "sp600",
+   "action": "addition",
+   "ticker": "TZIC",
+   "company": "Trinzic",
+   "sector": "Industrials",
+   "effective_date": "2027-01-04",
+   "announced_date": "2026-12-30",
+   "url": "https://press.spglobal.com/2026-12-30-Trinzic-and-Caris-Life-Sciences-Set-to-Join-S-P-SmallCap-600"
+  },
   {
    "index": "sp600",
    "action": "deletion",
